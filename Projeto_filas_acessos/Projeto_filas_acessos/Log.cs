@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -8,6 +8,7 @@ namespace Projeto_filas_acessos
 {
     internal class Log
     {
+        //Propriedades
         private DateTime _dtAcesso;
         private Usuario _usuario;
         private bool _tipoAcesso;
@@ -18,36 +19,34 @@ namespace Projeto_filas_acessos
 
         }
 
-        public Log(DateTime dtAcesso, Usuario usuario, bool tipoAcesso)
+        public Log(Usuario usuario, bool tipoAcesso)
         {
-            DtAcesso = dtAcesso;
+            DtAcesso = DateTime.Now;
             Usuario = usuario;
             TipoAcesso = tipoAcesso;
         }
 
         //Getters e Setters
-
-        public DateTime DtAcesso {
+        public DateTime DtAcesso
+        {
 
             get { return _dtAcesso; }
             set { _dtAcesso = value; }
         }
 
-        public Usuario Usuario {
+        public Usuario Usuario
+        {
 
             get { return _usuario; }
             set { _usuario = value; }
         }
 
-        public bool TipoAcesso {
+        public bool TipoAcesso
+        {
 
             get { return _tipoAcesso; }
             set { _tipoAcesso = value; }
         }
 
-        public string ObterTipoAcesso()
-        {
-            return TipoAcesso ? "Autorizado" : "Negado";
-        }
     }
 }
